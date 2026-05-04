@@ -1,0 +1,158 @@
+    body {
+        font-family: 'Arial Black', Gadget, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: var(--bg);
+        color: var(--text);
+    }
+
+    /* Split Screen Hero */
+    .hero {
+        display: flex;
+        height: 100vh;
+        width: 100%;
+        overflow: hidden;
+        border-bottom: 10px solid var(--text);
+    }
+
+    .hero-left {
+        flex: 1;
+        padding: 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        background: #f4f4f4;
+    }
+
+    .hero-left h1 {
+        font-size: 8rem;
+        line-height: 0.8;
+        margin: 0;
+        text-transform: uppercase;
+    }
+
+    .hero-left p {
+        font-family: 'Helvetica', sans-serif;
+        font-size: 1.2rem;
+        margin-top: 20px;
+        max-width: 400px;
+    }
+
+    .hero-right {
+        flex: 1;
+        background: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop') no-repeat center center;
+        background-size: cover;
+    }
+
+    /* Navigation Bar - Vertical & Fixed */
+    nav {
+        position: fixed;
+        right: 40px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 100;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 20px 0;
+        text-align: right;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: var(--text);
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        writing-mode: vertical-rl;
+        transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: var(--accent);
+    }
+
+    /* Content Sections */
+    .section-container {
+        padding: 100px 10%;
+    }
+
+    h2 {
+        font-size: 4rem;
+        text-transform: uppercase;
+        margin-bottom: 50px;
+    }
+
+    /* About Grid */
+    .about-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        font-family: 'Helvetica', sans-serif;
+        font-weight: 400;
+        line-height: 1.8;
+    }
+
+    /* Masonry-Style Gallery */
+    .masonry {
+        column-count: 2;
+        column-gap: 20px;
+    }
+
+    .masonry img {
+        width: 100%;
+        margin-bottom: 20px;
+        filter: grayscale(100%);
+        transition: filter 0.5s ease;
+    }
+
+    .masonry img:hover {
+        filter: grayscale(0%);
+    }
+
+    /* Contact Section */
+    #contact {
+        background: var(--text);
+        color: white;
+        padding: 100px 10%;
+    }
+
+    .contact-input {
+        width: 100%;
+        background: transparent;
+        border: none;
+        border-bottom: 2px solid #333;
+        color: white;
+        padding: 20px 0;
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+        font-family: inherit;
+    }
+
+    .contact-input:focus {
+        outline: none;
+        border-color: var(--accent);
+    }
+
+    button {
+        background: var(--accent);
+        color: white;
+        border: none;
+        padding: 20px 50px;
+        font-size: 1rem;
+        font-weight: bold;
+        text-transform: uppercase;
+        cursor: pointer;
+    }
+
+    footer {
+        padding: 40px;
+        text-align: left;
+        font-size: 0.8rem;
+    }
+</style>
